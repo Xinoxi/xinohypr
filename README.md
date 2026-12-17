@@ -26,7 +26,7 @@ XinoHypr is my personal Hyprland configuration written in Lua, focused on consis
 - Dwindle, Scrolling and Master layouts
 - Per-workspace floating mode
 - Unified keybindings
-- Optional DMS integration├── README.md
+- Optional DMS integration
 - Screen recording
 
 ## Requirements
