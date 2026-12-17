@@ -1,0 +1,335 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 88310 16598" width="960" height="180" role="img" aria-labelledby="title">
+  <title id="title">XinoHypr</title>
+  <style>
+    .logo-base { fill: #24292f; }
+    .shine-color { stop-color: #0969da; }
+    @media (prefers-color-scheme: dark) {
+      .logo-base { fill: #ffffff; }
+      .shine-color { stop-color: #75cfff; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .shine { display: none; }
+    }
+  </style>
+  <defs>
+    <linearGradient id="shine-gradient">
+      <stop offset="0" class="shine-color" stop-color="#0969da" stop-opacity="0"/>
+      <stop offset="0.5" class="shine-color" stop-color="#0969da" stop-opacity="0.85"/>
+      <stop offset="1" class="shine-color" stop-color="#0969da" stop-opacity="0"/>
+    </linearGradient>
+    <mask id="logo-mask" maskUnits="userSpaceOnUse" x="0" y="0" width="88310" height="16598">
+      <g fill="#ffffff">
+    <rect x="1000" y="1000" width="1233" height="2433" />
+    <rect x="2233" y="1000" width="1233" height="2433" />
+    <path d="M696 -512V790H-20V962H856V-512ZM376 -512V446H-20V618H536V-512Z" transform="translate(3466 2921) scale(1 -1)" />
+    <rect x="7165" y="1000" width="1233" height="2433" />
+    <rect x="8398" y="1000" width="1233" height="2433" />
+    <path d="M696 -512V790H-20V962H856V-512ZM376 -512V446H-20V618H536V-512Z" transform="translate(9631 2921) scale(1 -1)" />
+    <rect x="12097" y="1000" width="1233" height="2433" />
+    <rect x="13330" y="1000" width="1233" height="2433" />
+    <path d="M696 -512V790H-20V962H856V-512ZM376 -512V446H-20V618H536V-512Z" transform="translate(14563 2921) scale(1 -1)" />
+    <rect x="17029" y="1000" width="1233" height="2433" />
+    <rect x="18262" y="1000" width="1233" height="2433" />
+    <rect x="19495" y="1000" width="1233" height="2433" />
+    <path d="M696 -512V790H-20V962H856V-512ZM376 -512V446H-20V618H536V-512Z" transform="translate(20728 2921) scale(1 -1)" />
+    <rect x="25660" y="1000" width="1233" height="2433" />
+    <rect x="26893" y="1000" width="1233" height="2433" />
+    <path d="M696 -512V790H-20V962H856V-512ZM376 -512V446H-20V618H536V-512Z" transform="translate(28126 2921) scale(1 -1)" />
+    <rect x="31825" y="1000" width="1233" height="2433" />
+    <rect x="33058" y="1000" width="1233" height="2433" />
+    <rect x="34291" y="1000" width="1233" height="2433" />
+    <rect x="35524" y="1000" width="1233" height="2433" />
+    <rect x="36757" y="1000" width="1233" height="2433" />
+    <rect x="37990" y="1000" width="1233" height="2433" />
+    <path d="M696 -512V790H-20V962H856V-512ZM376 -512V446H-20V618H536V-512Z" transform="translate(39223 2921) scale(1 -1)" />
+    <rect x="42922" y="1000" width="1233" height="2433" />
+    <rect x="44155" y="1000" width="1233" height="2433" />
+    <path d="M696 -512V790H-20V962H856V-512ZM376 -512V446H-20V618H536V-512Z" transform="translate(45388 2921) scale(1 -1)" />
+    <rect x="49087" y="1000" width="1233" height="2433" />
+    <rect x="50320" y="1000" width="1233" height="2433" />
+    <path d="M696 -512V790H-20V962H856V-512ZM376 -512V446H-20V618H536V-512Z" transform="translate(51553 2921) scale(1 -1)" />
+    <rect x="54019" y="1000" width="1233" height="2433" />
+    <rect x="55252" y="1000" width="1233" height="2433" />
+    <path d="M696 -512V790H-20V962H856V-512ZM376 -512V446H-20V618H536V-512Z" transform="translate(56485 2921) scale(1 -1)" />
+    <rect x="61417" y="1000" width="1233" height="2433" />
+    <rect x="62650" y="1000" width="1233" height="2433" />
+    <path d="M696 -512V790H-20V962H856V-512ZM376 -512V446H-20V618H536V-512Z" transform="translate(63883 2921) scale(1 -1)" />
+    <rect x="66349" y="1000" width="1233" height="2433" />
+    <rect x="67582" y="1000" width="1233" height="2433" />
+    <rect x="68815" y="1000" width="1233" height="2433" />
+    <rect x="70048" y="1000" width="1233" height="2433" />
+    <rect x="71281" y="1000" width="1233" height="2433" />
+    <rect x="72514" y="1000" width="1233" height="2433" />
+    <path d="M696 -512V790H-20V962H856V-512ZM376 -512V446H-20V618H536V-512Z" transform="translate(73747 2921) scale(1 -1)" />
+    <rect x="77446" y="1000" width="1233" height="2433" />
+    <rect x="78679" y="1000" width="1233" height="2433" />
+    <rect x="79912" y="1000" width="1233" height="2433" />
+    <rect x="81145" y="1000" width="1233" height="2433" />
+    <rect x="82378" y="1000" width="1233" height="2433" />
+    <rect x="83611" y="1000" width="1233" height="2433" />
+    <path d="M696 -512V790H-20V962H856V-512ZM376 -512V446H-20V618H536V-512Z" transform="translate(84844 2921) scale(1 -1)" />
+    <path d="M696 790V1921H856V962H1253V790ZM376 446V1921H536V618H1253V446Z" transform="translate(1000 5354) scale(1 -1)" />
+    <rect x="2233" y="3433" width="1233" height="2433" />
+    <rect x="3466" y="3433" width="1233" height="2433" />
+    <path d="M696 -512V790H-20V962H856V-512ZM376 -512V446H-20V618H536V-512Z" transform="translate(4699 5354) scale(1 -1)" />
+    <rect x="5932" y="3433" width="1233" height="2433" />
+    <rect x="7165" y="3433" width="1233" height="2433" />
+    <path d="M376 -512V962H1253V790H536V-512ZM696 -512V618H1253V446H856V-512Z" transform="translate(8398 5354) scale(1 -1)" />
+    <path d="M-20 790V962H376V1921H536V790ZM-20 446V618H696V1921H856V446Z" transform="translate(9631 5354) scale(1 -1)" />
+    <rect x="12097" y="3433" width="1233" height="2433" />
+    <rect x="13330" y="3433" width="1233" height="2433" />
+    <path d="M376 -512V1921H536V-512ZM696 -512V1921H856V-512Z" transform="translate(14563 5354) scale(1 -1)" />
+    <rect x="17029" y="3433" width="1233" height="2433" />
+    <rect x="18262" y="3433" width="1233" height="2433" />
+    <rect x="19495" y="3433" width="1233" height="2433" />
+    <rect x="20728" y="3433" width="1233" height="2433" />
+    <path d="M696 -512V790H-20V962H856V-512ZM376 -512V446H-20V618H536V-512Z" transform="translate(21961 5354) scale(1 -1)" />
+    <rect x="25660" y="3433" width="1233" height="2433" />
+    <rect x="26893" y="3433" width="1233" height="2433" />
+    <path d="M376 -512V1921H536V-512ZM696 -512V1921H856V-512Z" transform="translate(28126 5354) scale(1 -1)" />
+    <rect x="30592" y="3433" width="1233" height="2433" />
+    <rect x="31825" y="3433" width="1233" height="2433" />
+    <path d="M376 -512V962H1253V790H536V-512ZM696 -512V618H1253V446H856V-512Z" transform="translate(33058 5354) scale(1 -1)" />
+    <path d="M-20 790V962H1253V790ZM-20 446V618H1253V446Z" transform="translate(34291 5354) scale(1 -1)" />
+    <path d="M-20 790V962H1253V790ZM-20 446V618H1253V446Z" transform="translate(35524 5354) scale(1 -1)" />
+    <path d="M-20 790V962H1253V790ZM-20 446V618H1253V446Z" transform="translate(36757 5354) scale(1 -1)" />
+    <rect x="37990" y="3433" width="1233" height="2433" />
+    <rect x="39223" y="3433" width="1233" height="2433" />
+    <path d="M696 -512V790H-20V962H856V-512ZM376 -512V446H-20V618H536V-512Z" transform="translate(40456 5354) scale(1 -1)" />
+    <rect x="42922" y="3433" width="1233" height="2433" />
+    <rect x="44155" y="3433" width="1233" height="2433" />
+    <path d="M376 -512V1921H536V-512ZM696 -512V1921H856V-512Z" transform="translate(45388 5354) scale(1 -1)" />
+    <rect x="49087" y="3433" width="1233" height="2433" />
+    <rect x="50320" y="3433" width="1233" height="2433" />
+    <path d="M376 -512V1921H536V-512ZM696 -512V1921H856V-512Z" transform="translate(51553 5354) scale(1 -1)" />
+    <path d="M696 790V1921H856V962H1253V790ZM376 446V1921H536V618H1253V446Z" transform="translate(54019 5354) scale(1 -1)" />
+    <rect x="55252" y="3433" width="1233" height="2433" />
+    <rect x="56485" y="3433" width="1233" height="2433" />
+    <path d="M696 -512V790H-20V962H856V-512ZM376 -512V446H-20V618H536V-512Z" transform="translate(57718 5354) scale(1 -1)" />
+    <rect x="60184" y="3433" width="1233" height="2433" />
+    <rect x="61417" y="3433" width="1233" height="2433" />
+    <path d="M376 -512V962H1253V790H536V-512ZM696 -512V618H1253V446H856V-512Z" transform="translate(62650 5354) scale(1 -1)" />
+    <path d="M-20 790V962H376V1921H536V790ZM-20 446V618H696V1921H856V446Z" transform="translate(63883 5354) scale(1 -1)" />
+    <rect x="66349" y="3433" width="1233" height="2433" />
+    <rect x="67582" y="3433" width="1233" height="2433" />
+    <path d="M376 -512V962H1253V790H536V-512ZM696 -512V618H1253V446H856V-512Z" transform="translate(68815 5354) scale(1 -1)" />
+    <path d="M-20 790V962H1253V790ZM-20 446V618H1253V446Z" transform="translate(70048 5354) scale(1 -1)" />
+    <path d="M-20 790V962H1253V790ZM-20 446V618H1253V446Z" transform="translate(71281 5354) scale(1 -1)" />
+    <rect x="72514" y="3433" width="1233" height="2433" />
+    <rect x="73747" y="3433" width="1233" height="2433" />
+    <path d="M696 -512V790H-20V962H856V-512ZM376 -512V446H-20V618H536V-512Z" transform="translate(74980 5354) scale(1 -1)" />
+    <rect x="77446" y="3433" width="1233" height="2433" />
+    <rect x="78679" y="3433" width="1233" height="2433" />
+    <path d="M376 -512V962H1253V790H536V-512ZM696 -512V618H1253V446H856V-512Z" transform="translate(79912 5354) scale(1 -1)" />
+    <path d="M-20 790V962H1253V790ZM-20 446V618H1253V446Z" transform="translate(81145 5354) scale(1 -1)" />
+    <path d="M-20 790V962H1253V790ZM-20 446V618H1253V446Z" transform="translate(82378 5354) scale(1 -1)" />
+    <rect x="83611" y="3433" width="1233" height="2433" />
+    <rect x="84844" y="3433" width="1233" height="2433" />
+    <path d="M696 -512V790H-20V962H856V-512ZM376 -512V446H-20V618H536V-512Z" transform="translate(86077 5354) scale(1 -1)" />
+    <path d="M696 790V1921H856V962H1253V790ZM376 446V1921H536V618H1253V446Z" transform="translate(2233 7787) scale(1 -1)" />
+    <rect x="3466" y="5866" width="1233" height="2433" />
+    <rect x="4699" y="5866" width="1233" height="2433" />
+    <rect x="5932" y="5866" width="1233" height="2433" />
+    <path d="M376 -512V962H1253V790H536V-512ZM696 -512V618H1253V446H856V-512Z" transform="translate(7165 7787) scale(1 -1)" />
+    <path d="M-20 790V962H376V1921H536V790ZM-20 446V618H696V1921H856V446Z" transform="translate(8398 7787) scale(1 -1)" />
+    <rect x="12097" y="5866" width="1233" height="2433" />
+    <rect x="13330" y="5866" width="1233" height="2433" />
+    <path d="M376 -512V1921H536V-512ZM696 -512V1921H856V-512Z" transform="translate(14563 7787) scale(1 -1)" />
+    <rect x="17029" y="5866" width="1233" height="2433" />
+    <rect x="18262" y="5866" width="1233" height="2433" />
+    <path d="M376 -512V962H1253V790H536V-512ZM696 -512V618H1253V446H856V-512Z" transform="translate(19495 7787) scale(1 -1)" />
+    <rect x="20728" y="5866" width="1233" height="2433" />
+    <rect x="21961" y="5866" width="1233" height="2433" />
+    <path d="M696 -512V790H-20V962H856V-512ZM376 -512V446H-20V618H536V-512Z" transform="translate(23194 7787) scale(1 -1)" />
+    <rect x="25660" y="5866" width="1233" height="2433" />
+    <rect x="26893" y="5866" width="1233" height="2433" />
+    <path d="M376 -512V1921H536V-512ZM696 -512V1921H856V-512Z" transform="translate(28126 7787) scale(1 -1)" />
+    <rect x="30592" y="5866" width="1233" height="2433" />
+    <rect x="31825" y="5866" width="1233" height="2433" />
+    <path d="M376 -512V1921H536V-512ZM696 -512V1921H856V-512Z" transform="translate(33058 7787) scale(1 -1)" />
+    <rect x="37990" y="5866" width="1233" height="2433" />
+    <rect x="39223" y="5866" width="1233" height="2433" />
+    <path d="M376 -512V1921H536V-512ZM696 -512V1921H856V-512Z" transform="translate(40456 7787) scale(1 -1)" />
+    <rect x="42922" y="5866" width="1233" height="2433" />
+    <rect x="44155" y="5866" width="1233" height="2433" />
+    <rect x="45388" y="5866" width="1233" height="2433" />
+    <rect x="46621" y="5866" width="1233" height="2433" />
+    <rect x="47854" y="5866" width="1233" height="2433" />
+    <rect x="49087" y="5866" width="1233" height="2433" />
+    <rect x="50320" y="5866" width="1233" height="2433" />
+    <path d="M376 -512V1921H536V-512ZM696 -512V1921H856V-512Z" transform="translate(51553 7787) scale(1 -1)" />
+    <path d="M696 790V1921H856V962H1253V790ZM376 446V1921H536V618H1253V446Z" transform="translate(55252 7787) scale(1 -1)" />
+    <rect x="56485" y="5866" width="1233" height="2433" />
+    <rect x="57718" y="5866" width="1233" height="2433" />
+    <rect x="58951" y="5866" width="1233" height="2433" />
+    <rect x="60184" y="5866" width="1233" height="2433" />
+    <path d="M376 -512V962H1253V790H536V-512ZM696 -512V618H1253V446H856V-512Z" transform="translate(61417 7787) scale(1 -1)" />
+    <path d="M-20 790V962H376V1921H536V790ZM-20 446V618H696V1921H856V446Z" transform="translate(62650 7787) scale(1 -1)" />
+    <rect x="66349" y="5866" width="1233" height="2433" />
+    <rect x="67582" y="5866" width="1233" height="2433" />
+    <rect x="68815" y="5866" width="1233" height="2433" />
+    <rect x="70048" y="5866" width="1233" height="2433" />
+    <rect x="71281" y="5866" width="1233" height="2433" />
+    <rect x="72514" y="5866" width="1233" height="2433" />
+    <path d="M376 -512V962H1253V790H536V-512ZM696 -512V618H1253V446H856V-512Z" transform="translate(73747 7787) scale(1 -1)" />
+    <path d="M-20 790V962H376V1921H536V790ZM-20 446V618H696V1921H856V446Z" transform="translate(74980 7787) scale(1 -1)" />
+    <rect x="77446" y="5866" width="1233" height="2433" />
+    <rect x="78679" y="5866" width="1233" height="2433" />
+    <rect x="79912" y="5866" width="1233" height="2433" />
+    <rect x="81145" y="5866" width="1233" height="2433" />
+    <rect x="82378" y="5866" width="1233" height="2433" />
+    <rect x="83611" y="5866" width="1233" height="2433" />
+    <path d="M376 -512V962H1253V790H536V-512ZM696 -512V618H1253V446H856V-512Z" transform="translate(84844 7787) scale(1 -1)" />
+    <path d="M-20 790V962H376V1921H536V790ZM-20 446V618H696V1921H856V446Z" transform="translate(86077 7787) scale(1 -1)" />
+    <rect x="2233" y="8299" width="1233" height="2433" />
+    <rect x="3466" y="8299" width="1233" height="2433" />
+    <path d="M376 -512V962H1253V790H536V-512ZM696 -512V618H1253V446H856V-512Z" transform="translate(4699 10220) scale(1 -1)" />
+    <rect x="5932" y="8299" width="1233" height="2433" />
+    <rect x="7165" y="8299" width="1233" height="2433" />
+    <path d="M696 -512V790H-20V962H856V-512ZM376 -512V446H-20V618H536V-512Z" transform="translate(8398 10220) scale(1 -1)" />
+    <rect x="12097" y="8299" width="1233" height="2433" />
+    <rect x="13330" y="8299" width="1233" height="2433" />
+    <path d="M376 -512V1921H536V-512ZM696 -512V1921H856V-512Z" transform="translate(14563 10220) scale(1 -1)" />
+    <rect x="17029" y="8299" width="1233" height="2433" />
+    <rect x="18262" y="8299" width="1233" height="2433" />
+    <path d="M376 -512V1921H536V-512ZM696 -512V1921H856V-512Z" transform="translate(19495 10220) scale(1 -1)" />
+    <path d="M696 790V1921H856V962H1253V790ZM376 446V1921H536V618H1253V446Z" transform="translate(20728 10220) scale(1 -1)" />
+    <rect x="21961" y="8299" width="1233" height="2433" />
+    <rect x="23194" y="8299" width="1233" height="2433" />
+    <path d="M696 -512V790H-20V962H856V-512ZM376 -512V446H-20V618H536V-512Z" transform="translate(24427 10220) scale(1 -1)" />
+    <rect x="25660" y="8299" width="1233" height="2433" />
+    <rect x="26893" y="8299" width="1233" height="2433" />
+    <path d="M376 -512V1921H536V-512ZM696 -512V1921H856V-512Z" transform="translate(28126 10220) scale(1 -1)" />
+    <rect x="30592" y="8299" width="1233" height="2433" />
+    <rect x="31825" y="8299" width="1233" height="2433" />
+    <path d="M376 -512V1921H536V-512ZM696 -512V1921H856V-512Z" transform="translate(33058 10220) scale(1 -1)" />
+    <rect x="37990" y="8299" width="1233" height="2433" />
+    <rect x="39223" y="8299" width="1233" height="2433" />
+    <path d="M376 -512V1921H536V-512ZM696 -512V1921H856V-512Z" transform="translate(40456 10220) scale(1 -1)" />
+    <rect x="42922" y="8299" width="1233" height="2433" />
+    <rect x="44155" y="8299" width="1233" height="2433" />
+    <path d="M376 -512V962H1253V790H536V-512ZM696 -512V618H1253V446H856V-512Z" transform="translate(45388 10220) scale(1 -1)" />
+    <path d="M-20 790V962H1253V790ZM-20 446V618H1253V446Z" transform="translate(46621 10220) scale(1 -1)" />
+    <path d="M-20 790V962H1253V790ZM-20 446V618H1253V446Z" transform="translate(47854 10220) scale(1 -1)" />
+    <rect x="49087" y="8299" width="1233" height="2433" />
+    <rect x="50320" y="8299" width="1233" height="2433" />
+    <path d="M376 -512V1921H536V-512ZM696 -512V1921H856V-512Z" transform="translate(51553 10220) scale(1 -1)" />
+    <path d="M696 790V1921H856V962H1253V790ZM376 446V1921H536V618H1253V446Z" transform="translate(56485 10220) scale(1 -1)" />
+    <rect x="57718" y="8299" width="1233" height="2433" />
+    <rect x="58951" y="8299" width="1233" height="2433" />
+    <path d="M376 -512V962H1253V790H536V-512ZM696 -512V618H1253V446H856V-512Z" transform="translate(60184 10220) scale(1 -1)" />
+    <path d="M-20 790V962H376V1921H536V790ZM-20 446V618H696V1921H856V446Z" transform="translate(61417 10220) scale(1 -1)" />
+    <rect x="66349" y="8299" width="1233" height="2433" />
+    <rect x="67582" y="8299" width="1233" height="2433" />
+    <path d="M376 -512V962H1253V790H536V-512ZM696 -512V618H1253V446H856V-512Z" transform="translate(68815 10220) scale(1 -1)" />
+    <path d="M-20 790V962H1253V790ZM-20 446V618H1253V446Z" transform="translate(70048 10220) scale(1 -1)" />
+    <path d="M-20 790V962H1253V790ZM-20 446V618H1253V446Z" transform="translate(71281 10220) scale(1 -1)" />
+    <path d="M-20 790V962H1253V790ZM-20 446V618H1253V446Z" transform="translate(72514 10220) scale(1 -1)" />
+    <path d="M-20 790V962H376V1921H536V790ZM-20 446V618H696V1921H856V446Z" transform="translate(73747 10220) scale(1 -1)" />
+    <rect x="77446" y="8299" width="1233" height="2433" />
+    <rect x="78679" y="8299" width="1233" height="2433" />
+    <path d="M376 -512V962H1253V790H536V-512ZM696 -512V618H1253V446H856V-512Z" transform="translate(79912 10220) scale(1 -1)" />
+    <path d="M-20 790V962H1253V790ZM-20 446V618H1253V446Z" transform="translate(81145 10220) scale(1 -1)" />
+    <path d="M-20 790V962H1253V790ZM-20 446V618H1253V446Z" transform="translate(82378 10220) scale(1 -1)" />
+    <rect x="83611" y="8299" width="1233" height="2433" />
+    <rect x="84844" y="8299" width="1233" height="2433" />
+    <path d="M696 -512V790H-20V962H856V-512ZM376 -512V446H-20V618H536V-512Z" transform="translate(86077 10220) scale(1 -1)" />
+    <rect x="1000" y="10732" width="1233" height="2433" />
+    <rect x="2233" y="10732" width="1233" height="2433" />
+    <path d="M376 -512V962H1253V790H536V-512ZM696 -512V618H1253V446H856V-512Z" transform="translate(3466 12653) scale(1 -1)" />
+    <path d="M-20 790V962H376V1921H536V790ZM-20 446V618H696V1921H856V446Z" transform="translate(4699 12653) scale(1 -1)" />
+    <rect x="7165" y="10732" width="1233" height="2433" />
+    <rect x="8398" y="10732" width="1233" height="2433" />
+    <path d="M696 -512V790H-20V962H856V-512ZM376 -512V446H-20V618H536V-512Z" transform="translate(9631 12653) scale(1 -1)" />
+    <rect x="12097" y="10732" width="1233" height="2433" />
+    <rect x="13330" y="10732" width="1233" height="2433" />
+    <path d="M376 -512V1921H536V-512ZM696 -512V1921H856V-512Z" transform="translate(14563 12653) scale(1 -1)" />
+    <rect x="17029" y="10732" width="1233" height="2433" />
+    <rect x="18262" y="10732" width="1233" height="2433" />
+    <path d="M376 -512V1921H536V-512ZM696 -512V1921H856V-512Z" transform="translate(19495 12653) scale(1 -1)" />
+    <path d="M696 790V1921H856V962H1253V790ZM376 446V1921H536V618H1253V446Z" transform="translate(21961 12653) scale(1 -1)" />
+    <rect x="23194" y="10732" width="1233" height="2433" />
+    <rect x="24427" y="10732" width="1233" height="2433" />
+    <rect x="25660" y="10732" width="1233" height="2433" />
+    <rect x="26893" y="10732" width="1233" height="2433" />
+    <path d="M376 -512V1921H536V-512ZM696 -512V1921H856V-512Z" transform="translate(28126 12653) scale(1 -1)" />
+    <path d="M696 790V1921H856V962H1253V790ZM376 446V1921H536V618H1253V446Z" transform="translate(30592 12653) scale(1 -1)" />
+    <rect x="31825" y="10732" width="1233" height="2433" />
+    <rect x="33058" y="10732" width="1233" height="2433" />
+    <rect x="34291" y="10732" width="1233" height="2433" />
+    <rect x="35524" y="10732" width="1233" height="2433" />
+    <rect x="36757" y="10732" width="1233" height="2433" />
+    <rect x="37990" y="10732" width="1233" height="2433" />
+    <path d="M376 -512V962H1253V790H536V-512ZM696 -512V618H1253V446H856V-512Z" transform="translate(39223 12653) scale(1 -1)" />
+    <path d="M-20 790V962H376V1921H536V790ZM-20 446V618H696V1921H856V446Z" transform="translate(40456 12653) scale(1 -1)" />
+    <rect x="42922" y="10732" width="1233" height="2433" />
+    <rect x="44155" y="10732" width="1233" height="2433" />
+    <path d="M376 -512V1921H536V-512ZM696 -512V1921H856V-512Z" transform="translate(45388 12653) scale(1 -1)" />
+    <rect x="49087" y="10732" width="1233" height="2433" />
+    <rect x="50320" y="10732" width="1233" height="2433" />
+    <path d="M376 -512V1921H536V-512ZM696 -512V1921H856V-512Z" transform="translate(51553 12653) scale(1 -1)" />
+    <rect x="57718" y="10732" width="1233" height="2433" />
+    <rect x="58951" y="10732" width="1233" height="2433" />
+    <path d="M376 -512V1921H536V-512ZM696 -512V1921H856V-512Z" transform="translate(60184 12653) scale(1 -1)" />
+    <rect x="66349" y="10732" width="1233" height="2433" />
+    <rect x="67582" y="10732" width="1233" height="2433" />
+    <path d="M376 -512V1921H536V-512ZM696 -512V1921H856V-512Z" transform="translate(68815 12653) scale(1 -1)" />
+    <rect x="77446" y="10732" width="1233" height="2433" />
+    <rect x="78679" y="10732" width="1233" height="2433" />
+    <path d="M376 -512V1921H536V-512ZM696 -512V1921H856V-512Z" transform="translate(79912 12653) scale(1 -1)" />
+    <rect x="83611" y="10732" width="1233" height="2433" />
+    <rect x="84844" y="10732" width="1233" height="2433" />
+    <path d="M376 -512V1921H536V-512ZM696 -512V1921H856V-512Z" transform="translate(86077 12653) scale(1 -1)" />
+    <path d="M696 790V1921H856V962H1253V790ZM376 446V1921H536V618H1253V446Z" transform="translate(1000 15086) scale(1 -1)" />
+    <path d="M-20 790V962H1253V790ZM-20 446V618H1253V446Z" transform="translate(2233 15086) scale(1 -1)" />
+    <path d="M-20 790V962H376V1921H536V790ZM-20 446V618H696V1921H856V446Z" transform="translate(3466 15086) scale(1 -1)" />
+    <path d="M696 790V1921H856V962H1253V790ZM376 446V1921H536V618H1253V446Z" transform="translate(7165 15086) scale(1 -1)" />
+    <path d="M-20 790V962H1253V790ZM-20 446V618H1253V446Z" transform="translate(8398 15086) scale(1 -1)" />
+    <path d="M-20 790V962H376V1921H536V790ZM-20 446V618H696V1921H856V446Z" transform="translate(9631 15086) scale(1 -1)" />
+    <path d="M696 790V1921H856V962H1253V790ZM376 446V1921H536V618H1253V446Z" transform="translate(12097 15086) scale(1 -1)" />
+    <path d="M-20 790V962H1253V790ZM-20 446V618H1253V446Z" transform="translate(13330 15086) scale(1 -1)" />
+    <path d="M-20 790V962H376V1921H536V790ZM-20 446V618H696V1921H856V446Z" transform="translate(14563 15086) scale(1 -1)" />
+    <path d="M696 790V1921H856V962H1253V790ZM376 446V1921H536V618H1253V446Z" transform="translate(17029 15086) scale(1 -1)" />
+    <path d="M-20 790V962H1253V790ZM-20 446V618H1253V446Z" transform="translate(18262 15086) scale(1 -1)" />
+    <path d="M-20 790V962H376V1921H536V790ZM-20 446V618H696V1921H856V446Z" transform="translate(19495 15086) scale(1 -1)" />
+    <path d="M696 790V1921H856V962H1253V790ZM376 446V1921H536V618H1253V446Z" transform="translate(23194 15086) scale(1 -1)" />
+    <path d="M-20 790V962H1253V790ZM-20 446V618H1253V446Z" transform="translate(24427 15086) scale(1 -1)" />
+    <path d="M-20 790V962H1253V790ZM-20 446V618H1253V446Z" transform="translate(25660 15086) scale(1 -1)" />
+    <path d="M-20 790V962H1253V790ZM-20 446V618H1253V446Z" transform="translate(26893 15086) scale(1 -1)" />
+    <path d="M-20 790V962H376V1921H536V790ZM-20 446V618H696V1921H856V446Z" transform="translate(28126 15086) scale(1 -1)" />
+    <path d="M696 790V1921H856V962H1253V790ZM376 446V1921H536V618H1253V446Z" transform="translate(31825 15086) scale(1 -1)" />
+    <path d="M-20 790V962H1253V790ZM-20 446V618H1253V446Z" transform="translate(33058 15086) scale(1 -1)" />
+    <path d="M-20 790V962H1253V790ZM-20 446V618H1253V446Z" transform="translate(34291 15086) scale(1 -1)" />
+    <path d="M-20 790V962H1253V790ZM-20 446V618H1253V446Z" transform="translate(35524 15086) scale(1 -1)" />
+    <path d="M-20 790V962H1253V790ZM-20 446V618H1253V446Z" transform="translate(36757 15086) scale(1 -1)" />
+    <path d="M-20 790V962H1253V790ZM-20 446V618H1253V446Z" transform="translate(37990 15086) scale(1 -1)" />
+    <path d="M-20 790V962H376V1921H536V790ZM-20 446V618H696V1921H856V446Z" transform="translate(39223 15086) scale(1 -1)" />
+    <path d="M696 790V1921H856V962H1253V790ZM376 446V1921H536V618H1253V446Z" transform="translate(42922 15086) scale(1 -1)" />
+    <path d="M-20 790V962H1253V790ZM-20 446V618H1253V446Z" transform="translate(44155 15086) scale(1 -1)" />
+    <path d="M-20 790V962H376V1921H536V790ZM-20 446V618H696V1921H856V446Z" transform="translate(45388 15086) scale(1 -1)" />
+    <path d="M696 790V1921H856V962H1253V790ZM376 446V1921H536V618H1253V446Z" transform="translate(49087 15086) scale(1 -1)" />
+    <path d="M-20 790V962H1253V790ZM-20 446V618H1253V446Z" transform="translate(50320 15086) scale(1 -1)" />
+    <path d="M-20 790V962H376V1921H536V790ZM-20 446V618H696V1921H856V446Z" transform="translate(51553 15086) scale(1 -1)" />
+    <path d="M696 790V1921H856V962H1253V790ZM376 446V1921H536V618H1253V446Z" transform="translate(57718 15086) scale(1 -1)" />
+    <path d="M-20 790V962H1253V790ZM-20 446V618H1253V446Z" transform="translate(58951 15086) scale(1 -1)" />
+    <path d="M-20 790V962H376V1921H536V790ZM-20 446V618H696V1921H856V446Z" transform="translate(60184 15086) scale(1 -1)" />
+    <path d="M696 790V1921H856V962H1253V790ZM376 446V1921H536V618H1253V446Z" transform="translate(66349 15086) scale(1 -1)" />
+    <path d="M-20 790V962H1253V790ZM-20 446V618H1253V446Z" transform="translate(67582 15086) scale(1 -1)" />
+    <path d="M-20 790V962H376V1921H536V790ZM-20 446V618H696V1921H856V446Z" transform="translate(68815 15086) scale(1 -1)" />
+    <path d="M696 790V1921H856V962H1253V790ZM376 446V1921H536V618H1253V446Z" transform="translate(77446 15086) scale(1 -1)" />
+    <path d="M-20 790V962H1253V790ZM-20 446V618H1253V446Z" transform="translate(78679 15086) scale(1 -1)" />
+    <path d="M-20 790V962H376V1921H536V790ZM-20 446V618H696V1921H856V446Z" transform="translate(79912 15086) scale(1 -1)" />
+    <path d="M696 790V1921H856V962H1253V790ZM376 446V1921H536V618H1253V446Z" transform="translate(83611 15086) scale(1 -1)" />
+    <path d="M-20 790V962H1253V790ZM-20 446V618H1253V446Z" transform="translate(84844 15086) scale(1 -1)" />
+    <path d="M-20 790V962H376V1921H536V790ZM-20 446V618H696V1921H856V446Z" transform="translate(86077 15086) scale(1 -1)" />
+      </g>
+    </mask>
+  </defs>
+  <g mask="url(#logo-mask)">
+    <rect class="logo-base" width="88310" height="16598" fill="#24292f"/>
+    <rect class="shine" x="-30000" y="0" width="30000" height="16598" fill="url(#shine-gradient)">
+      <animateTransform attributeName="transform" type="translate" values="0 0; 118310 0; 118310 0" keyTimes="0; 0.65; 1" dur="6s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+</svg>

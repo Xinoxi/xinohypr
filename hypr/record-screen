@@ -1,0 +1,32 @@
+#!/usr/bin/env bash
+set -eu
+
+recorder=$(type -P wf-recorder) || { echo "wf-recorder is required" >&2; exit 1; }
+command -v flock >/dev/null || { echo "flock is required" >&2; exit 1; }
+
+state="${XDG_RUNTIME_DIR:?}/hypr/${HYPRLAND_INSTANCE_SIGNATURE:?}/record-screen.pid"
+exec 9<>"$state"
+if ! flock -n 9; then
+    read -r pid < "$state" || exit 1
+    if [[ $pid =~ ^[1-9][0-9]*$ && /proc/$pid/exe -ef $recorder ]]; then
+        kill -INT "$pid"
+        exit 0
+    fi
+    echo "Recorder is busy or its executable changed" >&2
+    exit 1
+fi
+
+dir="${RECORDINGS_DIR:-$HOME/Videos/Recordings}"
+mkdir -p "$dir"
+file="$dir/$(date +%F_%H-%M-%S_%N).mp4"
+audio=()
+if command -v pactl >/dev/null; then
+    if sink=$(pactl get-default-sink) && [[ -n $sink ]]; then
+        audio=("--audio=$sink.monitor")
+    else
+        echo "No default audio sink. Recording video only." >&2
+    fi
+fi
+
+echo "$$" > "$state"
+exec "$recorder" "${audio[@]}" -f "$file"
