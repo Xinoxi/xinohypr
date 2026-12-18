@@ -154,7 +154,7 @@ See [KEYBINDINGS.md](hypr/KEYBINDINGS.md) for the complete list.
 ## Project structure
 
 ```text
-XinoHypr/
+xinohypr/
 ├── README.md
 └── hypr/
     ├── git-element/
