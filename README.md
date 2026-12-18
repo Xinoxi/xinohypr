@@ -59,8 +59,8 @@ XinoHypr is my personal Hyprland configuration written in Lua, focused on consis
 Clone the repository:
 
 ```bash
-git clone https://github.com/Xinoxi/XinoHypr.git
-cd XinoHypr
+git clone https://github.com/Xinoxi/xinohypr.git
+cd xinohypr
 ```
 
 Back up your existing Hyprland configuration:
