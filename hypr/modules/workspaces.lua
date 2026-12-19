@@ -42,15 +42,15 @@ local function getEligibleWindows(requiredWorkspace, allWorkspaces)
 	return windows
 end
 
-function workspaces.moveWindows(targetWorkspaceId, moveGroup)
+function workspaces.moveWindows(targetWorkspace, moveGroup)
 	local context = windowManagement.getContext()
-	if not context or context.workspace.addressable_name == tostring(targetWorkspaceId) then
+	if not context or context.workspace.addressable_name == tostring(targetWorkspace) then
 		return
 	end
 	if not moveGroup then
 		if context.window and not context.window.pinned then
 			windowManagement.dispatch(hl.dsp.window.move({
-				workspace = targetWorkspaceId,
+				workspace = targetWorkspace,
 				window = context.window,
 				follow = true,
 			}))
@@ -61,7 +61,7 @@ function workspaces.moveWindows(targetWorkspaceId, moveGroup)
 	local movedAny = false
 	for _, window in ipairs(getEligibleWindows(context.workspace.addressable_name)) do
 		if windowManagement.dispatch(hl.dsp.window.move({
-			workspace = targetWorkspaceId,
+			workspace = targetWorkspace,
 			window = window,
 			follow = false,
 		})) then
@@ -69,7 +69,7 @@ function workspaces.moveWindows(targetWorkspaceId, moveGroup)
 		end
 	end
 	if movedAny then
-		windowManagement.dispatch(hl.dsp.focus({ workspace = targetWorkspaceId }))
+		windowManagement.dispatch(hl.dsp.focus({ workspace = targetWorkspace }))
 	end
 end
 

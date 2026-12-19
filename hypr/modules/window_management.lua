@@ -141,6 +141,56 @@ function windowManagement.swapAlongAxis(preferredDirection, fallbackDirection)
 	end
 end
 
+local function getColumnNeighbor(window, step)
+	local layout = window.layout
+	local column = layout and layout.column
+	local windows = column and column.windows
+	if not windows or not window.stable_id then
+		return nil, false
+	end
+
+	-- A missing active window means the column snapshot is incomplete.
+	for index, member in ipairs(windows) do
+		if member.stable_id == window.stable_id then
+			local nextIndex = index + step
+			return windows[nextIndex], nextIndex < 1 or nextIndex > #windows
+		end
+	end
+	return nil, false
+end
+
+local function moveVertically(context, direction, dy)
+	local window = context.window
+	if window.pinned then
+		return
+	end
+
+	if context.layout == "scrolling" then
+		local neighbor, atEdge = getColumnNeighbor(window, dy)
+		if neighbor then
+			windowManagement.dispatch(windowDispatchers.swap({ target = neighbor }))
+			return
+		end
+		if not atEdge then
+			return
+		end
+	elseif context.layout == "dwindle" or context.layout == "master" then
+		-- Hyprland checks for a directional neighbor and swaps in one operation.
+		local result = hl.dispatch(windowDispatchers.swap({ direction = direction }))
+		if not result or result.ok ~= false or result.code ~= "not_found" or result.level ~= "info" then
+			return
+		end
+	else
+		return
+	end
+
+	windowManagement.dispatch(windowDispatchers.move({
+		window = window,
+		workspace = dy < 0 and "r-1" or "r+1",
+		follow = true,
+	}))
+end
+
 function windowManagement.handleArrow(action, direction, dx, dy)
 	local context = getEditableContext()
 	if not context then
@@ -149,6 +199,8 @@ function windowManagement.handleArrow(action, direction, dx, dy)
 
 	if context.floating then
 		windowManagement.positionFloatingWindow(context, action, dx * 80, dy * 80)
+	elseif action == "move" and dy ~= 0 then
+		moveVertically(context, direction, dy)
 	elseif action == "move" then
 		swapInDirection(context, direction)
 	elseif context.layout == "scrolling" and dx ~= 0 then

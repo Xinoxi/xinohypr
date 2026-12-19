@@ -76,6 +76,9 @@ for direction, delta in pairs(directions) do
 	end, { repeating = true })
 end
 
+bindAlt("CTRL + SHIFT + up", function() workspaces.moveWindows("r-1", true) end)
+bindAlt("CTRL + SHIFT + down", function() workspaces.moveWindows("r+1", true) end)
+
 for workspaceId = 1, 10 do
 	local numberKey = tostring(workspaceId % 10)
 	bindAlt(numberKey, dispatchers.focus({ workspace = workspaceId }))

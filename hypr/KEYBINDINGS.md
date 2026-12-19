@@ -19,7 +19,9 @@
 | Keybinding | Action |
 |---|---|
 | Alt + Arrow keys | Focus in that direction |
-| Alt + Shift + Arrow keys | Swap tiled windows, swap Scrolling columns horizontally or move a floating window |
+| Alt + Shift + Left / Right | Swap adjacent windows in Dwindle and Master or columns in Scrolling |
+| Alt + Shift + Up / Down | Swap with the window above / below, within the same column in Scrolling. At the edge, move to the previous / next workspace and follow |
+| Alt + Shift + Arrow keys while floating | Move by 80 logical pixels within the monitor without switching workspaces |
 | Alt + Ctrl + Arrow keys | Resize in 80-pixel steps or adjust a Scrolling column by 0.12 horizontally |
 | Alt + A | Swap right, then try left if the first swap fails |
 | Alt + S | Swap down, then try up if the first swap fails |
@@ -28,6 +30,8 @@
 | Alt + V | Toggle fullscreen |
 | Alt + P | Toggle pseudotiling |
 | Alt + Q | Request normal close of the focused window |
+
+Each press of Alt + Shift + Up / Down moves a tiled window one position. Press again at the top or bottom to cross the workspace boundary. Horizontal movement never changes workspaces. Group transfers skip the local swaps.
 
 ## Workspaces
 
@@ -63,9 +67,12 @@
 | Keybinding | Action |
 |---|---|
 | Alt + Ctrl + Shift + 1–0 | Move eligible windows from the current workspace to workspace 1–10 and follow once |
+| Alt + Ctrl + Shift + Up / Down | Move eligible windows to the previous / next workspace on this monitor and follow once |
 | Alt + Shift + Q | Request close on the current workspace only |
 | Alt + Ctrl + Shift + Q | Request close across all workspaces, including special workspaces |
 | Alt + Ctrl + Shift + Enter | Confirm the pending close within three seconds |
+
+Adjacent workspace moves use `r-1` and `r+1`, including empty workspaces. Use Ctrl for group moves. Alt + Shift + Q starts a close request.
 
 Pinned windows are excluded. Switching workspaces or letting the timer expire cancels the request. New windows are excluded from the original selection.
 
@@ -76,7 +83,7 @@ Pinned windows are excluded. Switching workspaces or letting the timer expire ca
 | Print | Capture an output | Hyprshot |
 | Alt + Print | Capture a window | Hyprshot |
 | Shift + Print | Capture a region | Hyprshot |
-| Alt + Shift + R | Start or stop recording | [record-screen and its dependencies](README.md#screen-recording) |
+| Alt + Shift + R | Start or stop recording | [record-screen](record-screen) and its [dependencies](../README.md#optional-dependencies) |
 
 ## Multimedia
 
